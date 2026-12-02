@@ -1,0 +1,14 @@
+[
+  {
+    "targets": ["host.docker.internal:3010"],
+    "labels": {
+      "stand": "main"
+    }
+  },
+  {
+    "targets": ["host.docker.internal:3011"],
+    "labels": {
+      "stand": "develop"
+    }
+  }
+]
